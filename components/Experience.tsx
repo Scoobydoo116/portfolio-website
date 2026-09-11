@@ -15,7 +15,9 @@ export default function Experience() {
                 {job.role}{" "}
                 <span className="text-accent">@ {job.company}</span>
               </h3>
-              <span className="font-mono text-xs text-muted">{job.dates}</span>
+              <span className="font-mono text-xs text-muted">
+                {job.location} · {job.dates}
+              </span>
             </div>
             <ul className="mt-4 space-y-2">
               {job.bullets.map((bullet, i) => (

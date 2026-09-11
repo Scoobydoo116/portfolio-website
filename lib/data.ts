@@ -7,7 +7,7 @@ export const profile = {
   github: "https://github.com/Scoobydoo116",
   resumeUrl: "/resume.pdf",
   summary:
-    "Computer Science student at Piedmont University (minor in Math and Accounting, expected May 2026) with hands-on experience building scalable Android applications, fault-tolerant backend APIs, and AI-powered systems using RAG pipelines and LLM integration. Passionate about cloud-native architecture, mobile development, and shipping reliable software end to end.",
+    "Computer Science student at Piedmont University (minor in Math and Accounting, expected May 2027) with hands-on experience building scalable Android applications, fault-tolerant backend APIs, and AI-powered systems using RAG pipelines and LLM integration. Passionate about cloud-native architecture, mobile development, and shipping reliable software end to end.",
 };
 
 export const highlights = [
@@ -68,6 +68,7 @@ export const experience = [
   {
     role: "Mobile App & Backend Development Intern",
     company: "Eazy Bytes Software Solutions",
+    location: "Remote",
     dates: "May – July 2025",
     bullets: [
       "Developed scalable Android application modules using Kotlin and Jetpack Compose with MVVM architecture, enhancing maintainability and enabling seamless feature additions.",
@@ -80,6 +81,7 @@ export const experience = [
   {
     role: "Software Development Intern",
     company: "Spoors Pvt Ltd",
+    location: "Remote",
     dates: "May – June 2024",
     bullets: [
       "Built features for cross-platform mobile apps using React Native with native Android components for a consistent iOS/Android experience.",
@@ -128,6 +130,18 @@ export const projects = [
     ],
     link: "https://github.com/Scoobydoo116",
   },
+  {
+    name: "Pokédex Chatbot",
+    subtitle: "Local RAG + Conversational AI",
+    tech: ["Python", "FastAPI", "SQLite", "Ollama (Llama 3.1 8B)", "PokeAPI", "Vanilla JS"],
+    bullets: [
+      "Built a conversational Pokédex answering stat, type, ability, evolution, and weakness questions grounded in a local cache of all 1,351 Pokémon, running entirely free with a locally-hosted Llama 3.1 8B model (no API costs or rate limits).",
+      "Implemented a RAG pipeline that parses each question, retrieves the exact matching Pokémon data, and feeds it to the LLM as grounding context instead of relying on the model's own recall.",
+      "Built a nearest-neighbor similarity engine over normalized 6-dimensional base-stat vectors to surface genuinely similar Pokémon, plus a full 18-type damage chart computed programmatically for exact weakness/resistance answers.",
+      "Added conversational memory so follow-up questions resolve to the last-discussed Pokémon, and a split-screen UI mimicking the physical Pokédex device with streaming chat responses.",
+    ],
+    link: "https://github.com/Scoobydoo116/pokedex-chatbot",
+  },
 ];
 
 export const education = {
@@ -135,8 +149,8 @@ export const education = {
   location: "Demorest, GA",
   degree: "Bachelor of Science in Computer Science",
   minor: "Minor in Math and Accounting",
-  graduation: "Expected Graduation: May 2026",
-  gpa: "GPA: 3.5",
+  graduation: "Expected Graduation: May 2027",
+  gpa: "GPA: 3.7",
   coursework: [
     "Data Structures",
     "Algorithms",
