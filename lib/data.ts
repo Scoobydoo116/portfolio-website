@@ -1,3 +1,5 @@
+import { basePath } from "@/lib/basePath";
+
 export const profile = {
   name: "Rohan Kavali",
   title: "Software Engineer — Mobile, Backend & AI",
@@ -5,7 +7,7 @@ export const profile = {
   email: "rohankavali14@gmail.com",
   linkedin: "https://www.linkedin.com/in/rohan-kavali-013820236/",
   github: "https://github.com/Scoobydoo116",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: `${basePath}/resume.pdf`,
   summary:
     "Computer Science student at Piedmont University (minor in Math and Accounting, expected May 2027) with hands-on experience building scalable Android applications, fault-tolerant backend APIs, and AI-powered systems using RAG pipelines and LLM integration. Passionate about cloud-native architecture, mobile development, and shipping reliable software end to end.",
 };

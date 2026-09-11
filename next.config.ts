@@ -1,7 +1,5 @@
 import type { NextConfig } from "next";
-
-const repoName = "portfolio-website";
-const isGithubActions = process.env.GITHUB_ACTIONS === "true";
+import { repoName, isGithubActions } from "./lib/basePath";
 
 const nextConfig: NextConfig = {
   output: "export",
